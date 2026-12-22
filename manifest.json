@@ -2,7 +2,7 @@
   "id": "somfy-rts",
   "type": "integration",
   "name": "Somfy RTS Bridge",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Somfy RTS shutters and awnings via a somfyrts2mqtt bridge (ESP32 + CC1101)",
   "icon": "Radio",
   "repo": "mchacher/sowel-plugin-somfy-rts",
@@ -44,5 +44,15 @@
       "defaultValue": "somfyrts2mqtt"
     }
   ],
-  "apiVersion": 2
+  "apiVersion": 2,
+  "requires": [
+    {
+      "capability": "mqtt-broker",
+      "settings": {
+        "url": "mqtt_url",
+        "username": "mqtt_username",
+        "password": "mqtt_password"
+      }
+    }
+  ]
 }
